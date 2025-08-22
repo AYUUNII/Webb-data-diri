@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pomodoro Timer — ayuuni</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="navwrap">
+      <div class="brand"><span class="dot"></span> Tyas</div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="skill.html">Skill</a>
+        <a href="timer.html">Timer Podo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">POMODORO TIMER</h2>
+    <p class="section-sub">"Podomoro timer" adalah alat yang digunakan untuk menerapkan Teknik Pomodoro, 
+
+sebuah metode manajemen waktu yang dikembangkan oleh Francesco Cirillo pada akhir tahun 1980-an.</p>
+
+    <div class="timer-wrap">
+      <div id="time" class="time">25:00</div>
+      <div class="controls" style="margin-top:10px">
+        <button class="cta primary" onclick="startTimer()">Start</button>
+        <button class="cta" onclick="pauseTimer()">Pause</button>
+        <button class="cta" onclick="resetTimer()">Reset</button>
+      </div>
+      <div class="controls" style="margin-top:10px">
+        <button class="cta" onclick="setWork()">Work (25)</button>
+        <button class="cta" onclick="setBreak()">Break (5)</button>
+      </div>
+    </div>
+
+    <footer>Stay focused. You got this!</footer>
+     <footer>© 2025 • Built with ♥ by ayunii</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
